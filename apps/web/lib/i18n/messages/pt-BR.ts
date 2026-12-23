@@ -343,4 +343,33 @@ export const ptBR = {
   "receipt.finish": "Conclua você mesmo",
   "receipt.retry": "Tentar de novo",
   "receipt.details": "Detalhes",
+  "veil.which": "Qual saldo do Veil enviar",
+  "veil.walletBalance": "Saldo da carteira",
+  "veil.spendingAccount": "Conta de gastos",
+  "veil.spendingDetail": "Seu endereço G…",
+  "veil.walletNote":
+    "Envia o USDC do endereço da sua carteira Veil (C…), que o Veil mostra como fundos na sua carteira de contrato.",
+  "veil.addressLabel": "Seu endereço de gastos",
+  "veil.checking": "Verificando essa conta…",
+  "veil.holds": "Essa conta tem {holds} USDC. Este navegador lembra o endereço.",
+  "veil.howTo":
+    "No Veil, abra Receive e copie o endereço de gastos (Spending). Ele começa com G. Este navegador lembra dele.",
+  "recover.title": "Recuperar uma transferência presa",
+  "recover.lede":
+    "Para uma transferência CCTP queimada para um endereço de carteira em vez de uma conta de token. Cole uma transação gerada por {script}, assine com a carteira dona do endereço preso e envie.",
+  "recover.wallet": "Carteira",
+  "recover.connect": "Conectar Phantom",
+  "recover.noPhantom": "Phantom não detectada",
+  "recover.openInPhantom": "Abra esta página no navegador da Phantom ou instale a extensão.",
+  "recover.payloadLabel": "Transação (base64)",
+  "recover.payloadPlaceholder": "Cole o base64 impresso pelo script de recuperação",
+  "recover.cancelled": "Solicitação à carteira cancelada",
+  "recover.failed": "Não foi concluído",
+  "recover.submitted": "Enviada",
+  "recover.viewSolscan": "Ver no Solscan",
+  "recover.confirm": "Confirme na sua carteira…",
+  "recover.waiting": "Aguardando a rede…",
+  "recover.submit": "Assinar e enviar",
+  "recover.note":
+    "O script de recuperação já assinou a taxa e o aluguel. Sua carteira só adiciona a assinatura do endereço preso. Se algo falhar, nenhum fundo é movido; o aluguel é devolvido quando a conta temporária é fechada na última etapa.",
 } as const satisfies MessageCatalog;

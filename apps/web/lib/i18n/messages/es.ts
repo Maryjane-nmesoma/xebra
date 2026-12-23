@@ -344,4 +344,33 @@ export const es = {
   "receipt.finish": "Termínala tú mismo",
   "receipt.retry": "Intentar de nuevo",
   "receipt.details": "Detalles",
+  "veil.which": "Qué saldo de Veil enviar",
+  "veil.walletBalance": "Saldo de la billetera",
+  "veil.spendingAccount": "Cuenta de gastos",
+  "veil.spendingDetail": "Tu dirección G…",
+  "veil.walletNote":
+    "Envía el USDC de la dirección de tu billetera Veil (C…), que Veil muestra como fondos en tu billetera de contrato.",
+  "veil.addressLabel": "Tu dirección de gastos",
+  "veil.checking": "Revisando esa cuenta…",
+  "veil.holds": "Esa cuenta tiene {holds} USDC. Este navegador recuerda la dirección.",
+  "veil.howTo":
+    "En Veil, abre Receive y copia la dirección de gastos (Spending). Empieza con G. Este navegador la recuerda.",
+  "recover.title": "Recuperar una transferencia varada",
+  "recover.lede":
+    "Para una transferencia CCTP quemada hacia una dirección de billetera en vez de una cuenta de token. Pega una transacción generada por {script}, fírmala con la billetera dueña de la dirección varada y envíala.",
+  "recover.wallet": "Billetera",
+  "recover.connect": "Conectar Phantom",
+  "recover.noPhantom": "No se detectó Phantom",
+  "recover.openInPhantom": "Abre esta página en el navegador de Phantom o instala la extensión.",
+  "recover.payloadLabel": "Transacción (base64)",
+  "recover.payloadPlaceholder": "Pega el base64 que imprimió el script de recuperación",
+  "recover.cancelled": "Solicitud a la billetera cancelada",
+  "recover.failed": "No se completó",
+  "recover.submitted": "Enviada",
+  "recover.viewSolscan": "Ver en Solscan",
+  "recover.confirm": "Confirma en tu billetera…",
+  "recover.waiting": "Esperando a la red…",
+  "recover.submit": "Firmar y enviar",
+  "recover.note":
+    "El script de recuperación ya firmó la comisión y la renta. Tu billetera solo agrega la firma de la dirección varada. Si algo falla, no se mueve ningún fondo; la renta se devuelve cuando la cuenta temporal se cierra en el último paso.",
 } as const satisfies MessageCatalog;

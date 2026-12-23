@@ -356,7 +356,7 @@ function CoinSendInner({
         after={[
           {
             label: "LayerZero fee",
-            value: gas ? `${gas.amount} ${gas.token}, in your wallet` : "In your wallet",
+            value: gas ? `about ${gas.amount} ${gas.token}, in your wallet` : "In your wallet",
             wrap: true,
           },
           { label: "Arrives in", value: `Usually ${layerZeroWindow(from, to)}`, wrap: true },

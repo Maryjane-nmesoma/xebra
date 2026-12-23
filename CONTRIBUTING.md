@@ -50,6 +50,12 @@ The deployed production surface includes:
 
 See the README's "Repo layout" for what is deployed versus what is in the repo but not deployed (such as the container stack). PRs against either are welcome; just say in the PR which side you're touching, since the deployed side has a materially higher bar (see `SECURITY.md`).
 
+## Errors
+
+Any error a person or an integrator sees must say plainly what happened, **whether money moved**,
+and what to do next. Never show a raw exception as the message. Where a send may have gone out (a
+network error or a timeout), check the chain before saying anything about it.
+
 ## Opening a PR
 
 - **Open your PR against `dev`.** Contributor PRs are merged into `dev` first and promoted to `main` on release.

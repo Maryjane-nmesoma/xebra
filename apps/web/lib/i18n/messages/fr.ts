@@ -347,4 +347,34 @@ export const fr = {
   "receipt.finish": "Terminez-le vous-même",
   "receipt.retry": "Réessayer",
   "receipt.details": "Détails",
+  "veil.which": "Quel solde Veil envoyer",
+  "veil.walletBalance": "Solde du portefeuille",
+  "veil.spendingAccount": "Compte de dépenses",
+  "veil.spendingDetail": "Votre adresse G…",
+  "veil.walletNote":
+    "Envoie les USDC détenus par l’adresse de votre portefeuille Veil (C…), affichés dans Veil comme fonds de votre portefeuille de contrat.",
+  "veil.addressLabel": "Votre adresse de dépenses",
+  "veil.checking": "Vérification de ce compte…",
+  "veil.holds": "Ce compte détient {holds} USDC. Ce navigateur retient l’adresse.",
+  "veil.howTo":
+    "Dans Veil, ouvrez Receive et copiez l’adresse de dépenses (Spending). Elle commence par G. Ce navigateur la retient.",
+  "recover.title": "Récupérer un transfert bloqué",
+  "recover.lede":
+    "Pour un transfert CCTP brûlé vers une adresse de portefeuille au lieu d’un compte de jeton. Collez une transaction produite par {script}, signez-la avec le portefeuille propriétaire de l’adresse bloquée, puis envoyez-la.",
+  "recover.wallet": "Portefeuille",
+  "recover.connect": "Connecter Phantom",
+  "recover.noPhantom": "Phantom non détecté",
+  "recover.openInPhantom":
+    "Ouvrez cette page dans le navigateur de Phantom ou installez l’extension.",
+  "recover.payloadLabel": "Transaction (base64)",
+  "recover.payloadPlaceholder": "Collez le base64 affiché par le script de récupération",
+  "recover.cancelled": "Demande au portefeuille annulée",
+  "recover.failed": "L’opération n’a pas abouti",
+  "recover.submitted": "Envoyée",
+  "recover.viewSolscan": "Voir sur Solscan",
+  "recover.confirm": "Confirmez dans votre portefeuille…",
+  "recover.waiting": "En attente du réseau…",
+  "recover.submit": "Signer et envoyer",
+  "recover.note":
+    "Le script de récupération a déjà signé pour les frais et le loyer. Votre portefeuille ajoute seulement la signature de l’adresse bloquée. En cas d’échec, aucun fonds ne bouge ; le loyer est remboursé à la fermeture du compte temporaire à la dernière étape.",
 } as const satisfies MessageCatalog;
