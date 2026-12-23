@@ -1,10 +1,12 @@
 /**
- * How assistant-facing text names what Xebra moves, from the list of coins that are live. Only USDC
- * is, so the wording is unchanged until a coin is added here.
+ * How assistant-facing text names what Xebra moves. It reads the same switch that offers the coin
+ * routes in /v1 (`lib/api/wiring.ts`), so the wording changes only when those routes are really on.
  */
-export const LIVE_COINS: readonly string[] = ["USDC"];
+export function liveCoins(flag = process.env.XEBRA_LAYERZERO_COINS): readonly string[] {
+  return flag === "1" ? ["USDC", "USDT0", "PYUSD", "USDe"] : ["USDC"];
+}
 
-export function assetWording(live: readonly string[] = LIVE_COINS): string {
+export function assetWording(live: readonly string[] = liveCoins()): string {
   const names = live.map((symbol) => (symbol === "USDC" ? "native USDC" : symbol));
   return names.length < 2
     ? (names[0] ?? "native USDC")
