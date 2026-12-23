@@ -344,6 +344,24 @@ export const en = {
   "veil.holds": "That account holds {holds} USDC. This browser remembers the address.",
   "veil.howTo":
     "In Veil, open Receive and copy the Spending address. It starts with G. This browser remembers it.",
+  "recover.title": "Recover a stranded transfer",
+  "recover.lede":
+    "For a CCTP transfer burned to a wallet address instead of a token account. Paste a transaction produced by {script}, sign it with the wallet that owns the stranded address, and submit.",
+  "recover.wallet": "Wallet",
+  "recover.connect": "Connect Phantom",
+  "recover.noPhantom": "Phantom not detected",
+  "recover.openInPhantom": "Open this page inside Phantom's browser, or install the extension.",
+  "recover.payloadLabel": "Transaction (base64)",
+  "recover.payloadPlaceholder": "Paste the base64 printed by the recovery script",
+  "recover.cancelled": "Wallet request cancelled",
+  "recover.failed": "That did not go through",
+  "recover.submitted": "Submitted",
+  "recover.viewSolscan": "View on Solscan",
+  "recover.confirm": "Confirm in your wallet…",
+  "recover.waiting": "Waiting for the network…",
+  "recover.submit": "Sign and submit",
+  "recover.note":
+    "The recovery script has already signed for the fee and rent. Your wallet only adds the signature for the stranded address. If anything fails, no funds move — the rent is refunded when the temporary account is closed in the final step.",
 } as const;
 
 export type MessageKey = keyof typeof en;

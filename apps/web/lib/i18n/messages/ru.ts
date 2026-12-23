@@ -355,4 +355,22 @@ export const ru = {
   "veil.holds": "На этом счёте {holds} USDC. Этот браузер запоминает адрес.",
   "veil.howTo":
     "В Veil откройте Receive и скопируйте расходный адрес (Spending). Он начинается с G. Этот браузер его запоминает.",
+  "recover.title": "Восстановить зависший перевод",
+  "recover.lede":
+    "Для перевода CCTP, сожжённого на адрес кошелька вместо токен-счёта. Вставьте транзакцию, созданную {script}, подпишите её кошельком, которому принадлежит этот адрес, и отправьте.",
+  "recover.wallet": "Кошелёк",
+  "recover.connect": "Подключить Phantom",
+  "recover.noPhantom": "Phantom не найден",
+  "recover.openInPhantom": "Откройте эту страницу в браузере Phantom или установите расширение.",
+  "recover.payloadLabel": "Транзакция (base64)",
+  "recover.payloadPlaceholder": "Вставьте base64, выведенный скриптом восстановления",
+  "recover.cancelled": "Запрос к кошельку отменён",
+  "recover.failed": "Не получилось",
+  "recover.submitted": "Отправлено",
+  "recover.viewSolscan": "Открыть в Solscan",
+  "recover.confirm": "Подтвердите в кошельке…",
+  "recover.waiting": "Ждём сеть…",
+  "recover.submit": "Подписать и отправить",
+  "recover.note":
+    "Скрипт восстановления уже подписал комиссию и ренту. Ваш кошелёк добавляет только подпись зависшего адреса. Если что-то не получится, средства не переместятся; рента вернётся, когда временный счёт закроется на последнем шаге.",
 } as const satisfies MessageCatalog;
